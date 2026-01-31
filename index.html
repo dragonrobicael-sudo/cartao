@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Cartão de Agradecimento</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #eefaf1;
+      font-family: Georgia, serif;
+      color: #2f4f3a;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 800px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    /* CARTÃO */
+    .card {
+      width: 320px;
+      height: 200px;
+      margin: 0 auto;
+      background-color: #e3f3ea;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+      cursor: pointer;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .card h1 {
+      font-size: 24px;
+      color: #5a8f6f;
+      margin: 0;
+    }
+
+    .card span {
+      font-size: 46px;
+      display: block;
+      margin-top: 10px;
+    }
+
+    /* ROSAS */
+    .rose {
+      position: absolute;
+      font-size: 26px;
+      opacity: 0.7;
+    }
+
+    .tl { top: 10px; left: 10px; }
+    .tr { top: 10px; right: 10px; }
+    .bl { bottom: 10px; left: 10px; }
+    .br { bottom: 10px; right: 10px; }
+
+    /* CARTA */
+    .letter {
+      display: none;
+      background-color: #ffffff;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+      margin-top: 30px;
+    }
+
+    .letter h2 {
+      color: #5a8f6f;
+      margin-top: 0;
+      margin-bottom: 20px;
+    }
+
+    .letter p {
+      font-size: 17px;
+      line-height: 1.6;
+      margin-bottom: 16px;
+      text-align: justify;
+    }
+
+    .flowers {
+      font-size: 48px;
+      margin: 20px 0;
+    }
+
+    .signature {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+      color: #4f7f64;
+    }
+
+    /* RESPONSIVO */
+    @media (max-width: 480px) {
+      .card {
+        width: 280px;
+        height: 180px;
+      }
+
+      .letter {
+        padding: 20px;
+      }
+
+      .letter p {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- CARTÃO -->
+    <div class="card" onclick="openLetter()">
+      <div class="rose tl">🌹</div>
+      <div class="rose tr">🌹</div>
+      <div class="rose bl">🌹</div>
+      <div class="rose br">🌹</div>
+
+      <div>
+        <h1>Clique para abrir</h1>
+        <span>🌷</span>
+      </div>
+    </div>
+
+    <!-- CARTA -->
+    <div class="letter" id="letter">
+      <h2>Com Gratidão 🌷</h2>
+
+      <p>
+        Thaís, quero deixar registrado o meu sincero agradecimento.
+        Obrigada pela paciência, dedicação e cuidado ao ensinar.
+      </p>
+
+      <p>
+        Sua disposição em explicar e ajudar fez toda a diferença
+        e tornou o aprendizado mais leve.
+      </p>
+
+      <p>
+        Que você receba em dobro tudo aquilo que oferece aos outros.
+        Muito obrigada por tudo.
+      </p>
+
+      <div class="flowers">🌷 🤍 🌸 🤍 🌷</div>
+
+      <div class="signature">
+        Com carinho e gratidão
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function openLetter() {
+      var card = document.querySelector('.card');
+      var letter = document.getElementById('letter');
+
+      card.style.display = 'none';
+      letter.style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
